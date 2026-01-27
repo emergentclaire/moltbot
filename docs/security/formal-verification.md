@@ -1,12 +1,14 @@
 ---
 title: Formal Verification (Security Models)
-summary: Machine-checked security models for Clawdbot’s highest-risk paths.
+summary: Machine-checked security models for Moltbot’s highest-risk paths (formerly Clawdbot).
 permalink: /security/formal-verification/
 ---
 
 # Formal Verification (Security Models)
 
-This page tracks Clawdbot’s **formal security models** (TLA+/TLC today; more as needed).
+This page tracks Moltbot’s **formal security models** (TLA+/TLC today; more as needed).
+
+> Moltbot was formerly named Clawdbot; some older references and commands may still use `clawdbot`.
 
 **Goal (north star):** provide a machine-checked argument that Clawdbot enforces its
 intended security policy (authorization, session isolation, tool gating, and
